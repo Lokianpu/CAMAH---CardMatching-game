@@ -1,0 +1,3 @@
+	In order to run the code smoothly you'll need a InteliJ IDE or Any IDE like VSCODE but you need to copy the Java files and Img folder(containing the images for the cards) and paste it into a new Empty folder.
+
+That's all Thank you Sir.Renz!!
